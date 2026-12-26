@@ -45,6 +45,15 @@ Hệ thống đã được đóng gói và triển khai (Production Deploy) hoà
 ### 🎥 Video Demo Giới thiệu
 * 📹 **[Xem Video Demo chi tiết trên Google Drive](https://drive.google.com/file/d/149VNcCCXVGMD3Jn9N_d0Y7JyDEgF6ZZ-/view?usp=drive_link)**
 
+### 🖼️ Tổng quan Giao diện 3 Phân hệ
+
+| 📋 Web Assessment (Public) | 👨‍⚕️ Clinical Portal (Staff / Admin) | 🧑‍🦽 Patient Portal (Bệnh nhân) |
+| :---: | :---: | :---: |
+| ![Web Assessment Landing](assets/screenshots/assess-landing.png) | ![Clinical Portal Dashboard](assets/screenshots/clinical-dashboard.png) | ![Patient Portal Dashboard](assets/screenshots/patient-dashboard.png) |
+| *Cổng tự đánh giá sức khỏe đầu gối trong 60 giây* | *Dashboard thống kê & điều phối lâm sàng* | *Không gian theo dõi phục hồi & kết nối bác sĩ* |
+
+> 🔍 *Nhấn vào bất kỳ hình ảnh nào để xem ở độ phân giải gốc (2K Retina). Chi tiết giao diện của từng luồng nghiệp vụ được minh họa trực tiếp trong mục **Tính năng nổi bật** bên dưới.*
+
 ## 📦 Cấu trúc dự án (Repositories)
 
 Hệ thống được thiết kế theo kiến trúc tách biệt gồm **1 Backend API trung tâm** và **3 ứng dụng Frontend chuyên biệt**:
@@ -96,6 +105,11 @@ Hệ thống được thiết kế theo kiến trúc tách biệt gồm **1 Back
 
 * **Opt-in Flow & Onboarding:** Đăng ký tham gia chương trình (hỗ trợ cả bệnh nhân mới và tái khám), tự động khởi tạo hồ sơ và gửi Email chào mừng kèm mật khẩu tạm thời.
 
+| 1️⃣ Thanh trượt Đánh giá Tương tác | 2️⃣ Phân loại Traffic-Light Zone | 3️⃣ Đăng ký Lộ trình (Opt-in Flow) |
+| :---: | :---: | :---: |
+| ![Interactive Symptom Sliders](assets/screenshots/assess-sliders.png) | ![Traffic-Light Red Zone Result](assets/screenshots/assess-result-red.png) | ![Opt-in Onboarding Form](assets/screenshots/assess-opt-in.png) |
+| *Lượng hóa mức độ đau & hạn chế vận động theo thời gian thực* | *Xếp loại vùng nguy cơ tức thì kèm khuyến nghị lâm sàng* | *Khởi tạo hồ sơ bệnh nhân mới hoặc liên kết tài khoản sẵn có* |
+
 ### 2. 👨‍⚕️ Clinical Portal (Dành cho Staff / Admin)
 
 * **Analytics Dashboard:** Thống kê tổng lượt đánh giá, tỷ lệ chuyển đổi (Opt-in conversion rate), biểu đồ phân bổ theo Zone và lịch sử hoạt động 7 ngày gần nhất.
@@ -106,6 +120,16 @@ Hệ thống được thiết kế theo kiến trúc tách biệt gồm **1 Back
 
 * **Real-time Inbox:** Giao diện quản lý hội thoại tập trung, hỗ trợ phản hồi bệnh nhân tức thì.
 
+| 📊 Analytics Dashboard | 🗂️ Quản lý Bài đánh giá & Bộ lọc Zone |
+| :---: | :---: |
+| ![Clinical Analytics Dashboard](assets/screenshots/clinical-dashboard.png) | ![Clinical Assessments Management](assets/screenshots/clinical-assessments.png) |
+| *Tổng hợp KPI chuyển đổi, biểu đồ lượt gửi 7 ngày & tỷ lệ phân bổ theo Zone* | *Tra cứu đánh giá từ Portal & Website công khai với bộ lọc Zone & Cursor Pagination* |
+
+| 🩺 Chi tiết Hồ sơ & Lịch sử Tiến triển | 👥 Quản lý Nhân sự & Phân quyền |
+| :---: | :---: |
+| ![Patient Clinical Detail Drawer](assets/screenshots/clinical-patient-detail.png) | ![Staff Management](assets/screenshots/clinical-staff.png) |
+| *Slide-over thông tin bệnh nhân, theo dõi lịch sử điểm số qua từng đợt đánh giá* | *Quản lý tài khoản Admin / Doctor, lọc trạng thái và kích hoạt / vô hiệu hóa* |
+
 ### 3. 🧑‍🦽 Patient Portal (Dành cho Bệnh nhân)
 
 * **Theo dõi Tiến độ:** Biểu đồ trực quan hóa quá trình phục hồi qua các lần đánh giá, xem lại chi tiết lịch sử từng bài kiểm tra.
@@ -113,6 +137,16 @@ Hệ thống được thiết kế theo kiến trúc tách biệt gồm **1 Back
 * **Bảo mật Tài khoản:** Cơ chế bắt buộc đổi mật khẩu trong lần đăng nhập đầu tiên (Force Change Password), khôi phục mật khẩu qua Email.
 
 * **Tùy chỉnh Thông báo:** Chủ động bật/tắt nhận thông báo nhắc nhở tái khám định kỳ.
+
+| 📈 Tổng quan & Xu hướng Điểm số | 📊 Biểu đồ Tiến triển & Nhật ký Đánh giá |
+| :---: | :---: |
+| ![Patient Dashboard Overview](assets/screenshots/patient-dashboard.png) | ![Patient Score Trend and History](assets/screenshots/patient-history.png) |
+| *Kết quả đánh giá gần nhất theo Zone & biểu đồ xu hướng phục hồi trực quan* | *Theo dõi lịch sử chuyển biến điểm số từ vùng Đỏ sang Vàng qua từng đợt khám* |
+
+| 📋 Chi tiết Báo cáo & Khuyến nghị Y tế | 🔔 Tùy chỉnh Nhắc lịch & Bảo mật Tài khoản |
+| :---: | :---: |
+| ![Patient Assessment Report Detail](assets/screenshots/patient-report-detail.png) | ![Patient Notification Preferences](assets/screenshots/patient-notifications.png) |
+| *Xem lại chỉ số Đau / Chức năng chi tiết kèm hướng dẫn tập luyện cá nhân hóa* | *Chủ động bật/tắt nhắc tái khám (14 & 30 ngày), nhận bài tập và đổi mật khẩu* |
 
 ### 4. 💬 Hệ thống Giao tiếp & Điểm nhấn Kỹ thuật (Backend & Real-time)
 
@@ -133,6 +167,11 @@ Hệ thống được thiết kế theo kiến trúc tách biệt gồm **1 Back
   * **Push Notification (FCM):** Hỗ trợ đa thiết bị (Multicast), tự động dọn dẹp token hết hạn.
 
   * **Automated Cron Jobs:** Tự động gửi email nhắc tái khám (Ngày 14 & Ngày 30), dọn dẹp thông báo cũ sau 30 ngày và cập nhật chuỗi Streak mỗi ngày.
+
+| 💬 Real-time Inbox — Giao diện Bác sĩ | ✨ Real-time Chat — Giao diện Bệnh nhân |
+| :---: | :---: |
+| ![Clinician Real-time Inbox](assets/screenshots/clinical-realtime-chat.png) | ![Patient Real-time Chat and Stickers](assets/screenshots/patient-realtime-chat.png) |
+| *Hộp thư tập trung với trạng thái Online, chuỗi `🔥 14` Streak, gửi ảnh, Reactions (`👍`, `❤️`) & Read Receipts (`✓✓`)* | *Tương tác đa phương tiện: Chuỗi `🔥 3` Streak, gửi ảnh tiến triển, Sticker, thanh Reaction / Reply & Read Receipts (`✓✓`)* |
 
 ## 🛠️ Công nghệ sử dụng
 
